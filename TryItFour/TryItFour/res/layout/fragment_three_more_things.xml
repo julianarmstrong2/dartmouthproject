@@ -1,0 +1,56 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingBottom="@dimen/activity_vertical_margin"
+    android:paddingLeft="@dimen/activity_horizontal_margin"
+    android:paddingRight="@dimen/activity_horizontal_margin"
+    android:paddingTop="@dimen/activity_vertical_margin"
+    tools:context="com.example.tryitfour.RateCravingProceed$PlaceholderFragment" >
+    <TextView
+        android:id="@+id/threethingstv"
+        style="?android:attr/textAppearanceMedium"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="@string/threethingstextview" />
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:layout_marginTop="100dip" >
+    <EditText android:id="@+id/threethingsedittext1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/threethingshint" />
+     <EditText android:id="@+id/threethingsedittext2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/threethingshint" />
+      <EditText android:id="@+id/threethingsedittext3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/threethingshint" />
+    <LinearLayout 
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:layout_weight="1">
+    <Button
+                android:id="@+id/threethingsbutton1"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/addmorebutton"
+                android:layout_weight="1"
+                android:onClick="addMore" />  
+    <Button
+                android:id="@+id/threethingsbutton2"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/viewsummarybutton"
+                android:layout_weight="1"
+                android:onClick="viewSummary" />
+    </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

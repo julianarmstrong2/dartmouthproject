@@ -1,0 +1,88 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/bigLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"> 
+  <LinearLayout 
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_weight="1">
+   <TextView
+       android:id="@+id/cravingnotnow2"
+       android:gravity="bottom|center"
+       style="?android:attr/textAppearanceMedium"
+       android:layout_width="fill_parent"
+       android:layout_height="fill_parent"
+       android:layout_weight="1"
+       android:text="@string/cravingnotnowtext2" />
+    <TextView
+       android:id="@+id/cravingnotnow3"
+       android:gravity="bottom|center"
+       style="?android:attr/textAppearanceMedium"
+       android:layout_width="fill_parent"
+       android:layout_height="fill_parent"
+       android:layout_weight="1"
+       android:text="@string/cravingnotnowtext3" />
+    </LinearLayout>
+    <LinearLayout 
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_weight="1">
+    <EditText
+        android:id="@+id/cravingnotnowt2"
+        style="?android:attr/textAppearanceMedium"
+        android:gravity="center"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_weight="1"
+        android:hint="@string/cravingnotnowt2text" />
+     <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_weight="1"
+        android:gravity="center">
+    <Button
+        android:id="@+id/cravingnotnow4"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:text="@string/cravingnotnowbuttontext"
+        android:textSize="10sp"
+        android:onClick="morningOnClick" />
+    <Button
+        android:id="@+id/cravingnotnow5"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:text="@string/cravingnotnowbuttontext2"
+        android:textSize="10sp"
+        android:onClick="afternoonOnClick" />
+    <Button
+        android:id="@+id/cravingnotnow6"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:text="@string/cravingnotnowbuttontext3"
+        android:textSize="10sp"
+        android:onClick="eveningOnClick" />
+    <Button
+        android:id="@+id/cravingnotnow7"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:text="@string/cravingnotnowbuttontext4"
+        android:textSize="10sp"
+        android:onClick="nightOnClick" />
+    </LinearLayout>
+</LinearLayout>
+<LinearLayout 
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:gravity="bottom|center">
+<Button
+        android:id="@+id/cravingnotnow8"
+        android:layout_width="90dp"
+        android:layout_height="wrap_content"
+        android:text="@string/cravingnotnowbuttontext5"
+        android:textSize="10sp"
+        android:onClick="onClick" />
+</LinearLayout>
+</LinearLayout>

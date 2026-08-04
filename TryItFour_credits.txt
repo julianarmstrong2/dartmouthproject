@@ -1,0 +1,13 @@
+button gradients by emmby - http://stackoverflow.com/questions/1521640/standard-android-button-with-a-different-color
+
+radio button listener by Andr.oid Eric - 
+   http://android-er.blogspot.com/2013/02/sharedpreferenceseditor-for-radiobutton.html
+
+show/hide chosen buttons by dipali - 
+          http://stackoverflow.com/questions/18909866/display-button-with-sharedpreference-value
+
+File I/O: vivz from slidenerd
+          http://www.youtube.com/user/slidenerd
+
+Bar Graph by Uriil
+    http://stackoverflow.com/questions/6491731/code-for-bar-graph-in-android

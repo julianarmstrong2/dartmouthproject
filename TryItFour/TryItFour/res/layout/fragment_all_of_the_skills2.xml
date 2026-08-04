@@ -1,0 +1,289 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:tools="http://schemas.android.com/tools" 
+        android:layout_width="fill_parent" 
+        android:layout_height="fill_parent" 
+        android:overScrollMode="always" 
+        android:isScrollContainer="true" 
+        android:scrollbarAlwaysDrawVerticalTrack="true" 
+        android:scrollbarStyle="outsideInset" 
+        android:scrollbars="vertical">
+<RelativeLayout 
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="@dimen/activity_vertical_margin"
+    android:paddingLeft="@dimen/activity_horizontal_margin"
+    android:paddingRight="@dimen/activity_horizontal_margin"
+    android:paddingTop="@dimen/activity_vertical_margin"
+    tools:context="com.example.tryitfour.ByMyself$PlaceholderFragment" >
+<TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/skillscouldhave2" />
+<LinearLayout 
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layout_marginTop="50dip">
+    <LinearLayout 
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+    <Button
+        android:id="@+id/skillscouldhave_"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|center"
+        android:text="@string/skillscouldhavetext1"
+        android:textSize="10dp"
+        android:onClick="onClick" />
+   <Button
+        android:id="@+id/skillscouldhave2"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|center"
+        android:text="@string/skillscouldhavetext2"
+        android:textSize="10dp" 
+        android:onClick="onClick2" />
+   </LinearLayout>
+   <LinearLayout 
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+    <Button
+        android:id="@+id/skillscouldhave3"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|center"
+        android:text="@string/skillscouldhavetext3"
+        android:textSize="10dp"
+        android:onClick="onClick3" />
+    <Button
+        android:id="@+id/skillscouldhave4"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|center"
+        android:text="@string/skillscouldhavetext4"
+        android:textSize="10dp"
+        android:onClick="onClick4" />
+    </LinearLayout>
+    <LinearLayout 
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+     <Button
+        android:id="@+id/skillscouldhave5"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|center"
+        android:text="@string/skillscouldhavetext5"
+        android:textSize="10dp"
+        android:onClick="onClick5" />
+   <Button
+        android:id="@+id/skillscouldhave6"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|center"
+        android:text="@string/skillscouldhavetext6"
+        android:textSize="10dp" 
+        android:onClick="onClick6" />
+   </LinearLayout>
+   <LinearLayout 
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+    <Button
+        android:id="@+id/skillscouldhave7"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|center"
+        android:text="@string/skillscouldhavetext7"
+        android:textSize="10dp"
+        android:onClick="onClick7" />
+    <Button
+        android:id="@+id/skillscouldhave8"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|center"
+        android:text="@string/skillscouldhavetext8"
+        android:textSize="10dp"
+        android:onClick="onClick8" />
+    </LinearLayout>
+   <LinearLayout 
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+    <Button
+        android:id="@+id/skillscouldhave9"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|center"
+        android:text="@string/skillscouldhavetext9"
+        android:textSize="10dp"
+        android:onClick="onClick9" />
+   <Button
+        android:id="@+id/skillscouldhave10"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|center"
+        android:text="@string/skillscouldhavetext10"
+        android:textSize="10dp" 
+        android:onClick="onClick10" />
+   </LinearLayout>
+  <LinearLayout 
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+    <Button
+        android:id="@+id/skillscouldhave11"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|center"
+        android:text="@string/skillscouldhavetext11"
+        android:textSize="10dp"
+        android:onClick="onClick11" />
+   <Button
+        android:id="@+id/skillscouldhave12"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|center"
+        android:text="@string/skillscouldhavetext12"
+        android:textSize="10dp" 
+        android:onClick="onClick12" />
+   </LinearLayout>
+     <LinearLayout 
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+       <Button
+        android:id="@+id/skillscouldhave13"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|center"
+        android:text="@string/skillscouldhavetext13"
+        android:textSize="10dp"
+        android:onClick="onClick13" />
+   <Button
+        android:id="@+id/skillscouldhave14"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|center"
+        android:text="@string/skillscouldhavetext14"
+        android:textSize="10dp" 
+        android:onClick="onClick14" />
+   </LinearLayout>
+     <LinearLayout 
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+       <Button
+        android:id="@+id/skillscouldhave15"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|center"
+        android:text="@string/skillscouldhavetext15"
+        android:textSize="10dp"
+        android:onClick="onClick15" />
+   <Button
+        android:id="@+id/skillscouldhave16"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|center"
+        android:text="@string/skillscouldhavetext16"
+        android:textSize="10dp" 
+        android:onClick="onClick16" />
+   </LinearLayout>
+     <LinearLayout 
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+       <Button
+        android:id="@+id/skillscouldhave17"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|center"
+        android:text="@string/skillscouldhavetext17"
+        android:textSize="10dp"
+        android:onClick="onClick17" />
+   <Button
+        android:id="@+id/skillscouldhave18"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|center"
+        android:text="@string/skillscouldhavetext18"
+        android:textSize="10dp" 
+        android:onClick="onClick18" />
+   </LinearLayout>
+     <LinearLayout 
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+       <Button
+        android:id="@+id/skillscouldhave19"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|center"
+        android:text="@string/skillscouldhavetext19"
+        android:textSize="10dp"
+        android:onClick="onClick19" />
+   <Button
+        android:id="@+id/skillscouldhave20"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|center"
+        android:text="@string/skillscouldhavetext20"
+        android:textSize="10dp" 
+        android:onClick="onClick20" />
+   </LinearLayout>
+     <LinearLayout 
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+       <Button
+        android:id="@+id/skillscouldhave21"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|center"
+        android:text="@string/skillscouldhavetext21"
+        android:textSize="10dp"
+        android:onClick="onClick21" />
+   <Button
+        android:id="@+id/skillscouldhave22"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|center"
+        android:text="@string/skillscouldhavetext22"
+        android:textSize="10dp" 
+        android:onClick="onClick22" />
+   </LinearLayout>
+     <LinearLayout 
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+       <Button
+        android:id="@+id/skillscouldhave23"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|center"
+        android:text="@string/skillscouldhavetext23"
+        android:textSize="10dp"
+        android:onClick="onClick23" />
+   <Button
+        android:id="@+id/skillscouldhave24"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|center"
+        android:text="@string/skillscouldhavetext24"
+        android:textSize="10dp" 
+        android:onClick="onClick24" />
+   </LinearLayout> 
+   <Button
+        android:id="@+id/skillscouldhavecenter"
+        android:layout_width="145dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="@string/skillscouldhavebutton"
+        android:textSize="10dp"
+        android:onClick="viewSummary" />
+  </LinearLayout>
+</RelativeLayout>
+</ScrollView>

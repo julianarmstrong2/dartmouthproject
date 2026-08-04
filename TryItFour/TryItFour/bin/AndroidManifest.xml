@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.tryitfour"
+    android:versionCode="1"
+    android:versionName="1.0" >
+
+    <uses-sdk
+        android:minSdkVersion="14"
+        android:targetSdkVersion="19" />
+
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="18" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@style/AppTheme" >
+        <activity
+            android:name="com.example.tryitfour.MainActivity"
+            android:label="@string/app_name" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.AccessCraving"
+            android:label="@string/title_activity_access_craving" >
+        </activity>
+        <activity android:name="org.achartengine.GraphicalActivity" />
+        <activity
+            android:name="com.example.tryitfour.RateIntensity"
+            android:label="@string/title_activity_rate_intensity" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.RateCravingProceed"
+            android:label="@string/title_activity_rate_craving_proceed" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.WhoWereYouWith"
+            android:label="@string/title_activity_who_were_you_with" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.ByMyself"
+            android:label="@string/title_activity_by_myself" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.WhereWereYou"
+            android:label="@string/title_activity_where_were_you" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.EndUpUsing"
+            android:label="@string/title_activity_end_up_using" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.AllOfTheSkills"
+            android:label="@string/title_activity_all_of_the_skills" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.AccessMyCopingSkills"
+            android:label="@string/title_activity_access_my_coping_skills" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.MyCopingSkills"
+            android:label="@string/title_activity_my_coping_skills" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.CopingSkillsList"
+            android:label="@string/title_activity_coping_skills_list" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.CravingNotNow"
+            android:label="@string/title_activity_craving_not_now" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.AllOfTheSkills2"
+            android:label="@string/title_activity_all_of_the_skills2" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.SkillsYouSaid"
+            android:label="@string/title_activity_skills_you_said" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.ViewSummary"
+            android:label="@string/title_activity_view_summary" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.ThreeMoreThings"
+            android:label="@string/title_activity_three_more_things" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.AddASkill"
+            android:label="@string/title_activity_add_askill" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.SomethingElse"
+            android:label="@string/title_activity_something_else" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.HowElseFeeling"
+            android:label="@string/title_activity_how_else_feeling" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.WhatOtherSkill"
+            android:label="@string/title_activity_what_other_skill" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.WhatOtherSkill2"
+            android:label="@string/title_activity_what_other_skill2" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.ClearMyHistory"
+            android:label="@string/title_activity_clear_my_history" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.CravingHistory"
+            android:label="@string/title_activity_craving_history" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.DrawGraph"
+            android:label="@string/title_activity_draw_graph" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.MyHistory"
+            android:label="@string/title_activity_my_history" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.MyApplication"
+            android:label="@string/title_activity_my_application" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.CopingStatistics"
+            android:label="@string/title_activity_coping_statistics" >
+        </activity>
+        <activity
+            android:name="com.example.tryitfour.CopingData"
+            android:label="@string/title_activity_coping_data" >
+        </activity>
+    </application>
+
+</manifest>

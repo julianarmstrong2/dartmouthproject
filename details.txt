@@ -1,0 +1,3 @@
+IDE used: Eclipse IDE for Java Developers, Kepler Service Release 2
+minimum sdk version: 14
+target sdk version: 19

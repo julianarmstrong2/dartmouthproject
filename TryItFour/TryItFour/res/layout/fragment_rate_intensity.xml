@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+  <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        tools:context=".RateIntensity" >
+     
+            <RadioGroup
+                android:id="@+id/rateCraving"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" >
+         
+                <RadioButton
+                    android:id="@+id/cravingone"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/cravingonetext" />
+                
+                <RadioButton
+                    android:id="@+id/cravingtwo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+              
+                <RadioButton
+                    android:id="@+id/cravingthree"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                
+                <RadioButton
+                    android:id="@+id/cravingfour"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                
+                <RadioButton
+                    android:id="@+id/cravingfive"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                
+                <RadioButton
+                    android:id="@+id/cravingsix"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                
+                <RadioButton
+                    android:id="@+id/cravingseven"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                
+                <RadioButton
+                    android:id="@+id/cravingeight"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                
+                <RadioButton
+                    android:id="@+id/cravingnine"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                
+                <RadioButton
+                    android:id="@+id/cravingten"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/cravingtentext" />
+     
+            </RadioGroup>
+         
+            <Button
+                android:id="@+id/cravingButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/cravingbuttontext"
+                android:onClick="rateCravingProceed" />
+    <TextView
+        android:id="@+id/checkedid"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+    <TextView
+        android:id="@+id/checkedindex"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+     
+     </LinearLayout>
